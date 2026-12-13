@@ -10,9 +10,8 @@ This document preserves the original Atlas baseline and records how each item en
 | Model | Latitude E7250 |
 | CPU | Intel Core i7-5600U (2 cores / 4 threads) |
 | Operating system at original baseline | Ubuntu Server 22.04 LTS |
-| Purchase price | $110 CAD |
 
-The supplied current-system audit records Ubuntu Server 24.04.4 LTS and kernel 6.8.0-137-generic.
+The historical post-upgrade audit records Ubuntu Server 24.04.4 LTS and kernel 6.8.0-137-generic.
 
 ## Memory
 
@@ -61,6 +60,6 @@ Component details and operational validation evidence remain to be recorded wher
 - Document Wi-Fi as the accepted Atlas v1 network path and wired networking as out of scope.
 - Validate server-duty power behavior.
 - Complete temperature and extended-reliability testing.
-- Record final component details, cost, photographs, and known limitations.
+- Record final component details, photographs, and known limitations.
 
 The previously observed USB error `-71` should remain documented until its current impact is tested.

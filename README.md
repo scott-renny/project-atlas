@@ -62,6 +62,8 @@ Nextcloud 34.0.3 file access and sync is complete on Atlas, with Tailscale priva
 
 These service acceptance results come from the completed owner validation session. Detailed application operations belong in the [COC Phase 9 record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-09-nextcloud). Atlas v1 remains operational; this milestone does not reopen its hardware scope. On December 12, 2026, existing Nextcloud was selected as the planned staging service for the legacy Windows 10 migration to MAIN-01. The migration is deferred because the source workstation has no display; no staging upload or service change is confirmed.
 
+December 12, 2026: interactive SSH from the renamed Windows administration laptop passed over both LAN and the private overlay using the existing passphrase-protected key. Ubuntu 24.04.5 LTS and kernel 6.8.0-155 were observed at login. No server-side change or release upgrade was performed; this was a scoped access check, not a new service audit.
+
 ## Physical Upgrade Status
 
 The project owner has confirmed that all planned physical upgrades, cleaning, and physical maintenance are complete:

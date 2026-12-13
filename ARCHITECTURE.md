@@ -4,7 +4,7 @@ This document describes the **host platform** of Atlas v1: the hardware, operati
 
 Detailed application configuration (Nextcloud, Pi-hole, n8n and so on) and the broader COC design are deliberately out of scope here. They are documented in the [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program).
 
-## Platform stack
+## Platform stack — historical September baseline
 
 ```mermaid
 flowchart TB
@@ -80,6 +80,8 @@ A normal reboot follows the same path from "Ubuntu boots" onward, and the host r
 
 ## Maintenance policy
 
+Preserve the legacy host until successor acceptance and recovery requirements are satisfied. Tailscale remains interim pending future validated NetBird migration. Do not infer current service health from the September inventory.
+
 > Recovery is automatic, security maintenance is automatic where safe, and potentially disruptive change is deliberate.
 
 | Change type | Handling |
@@ -101,7 +103,7 @@ A normal reboot follows the same path from "Ubuntu boots" onward, and the host r
 - Wi-Fi is the only network path.
 - A single laptop is the single host. The battery provides short-duration backup only.
 - Optional follow-up evidence is **not** reported as passed: SSD health, idle and sustained-load temperatures, cooling-stand and local-display validation, lid-close and suspend/hibernate checks, and an extended reliability test.
-- Atlas v2 (2U rack replacement) is a later phase and is not described here.
+- Atlas v2 (2U rack replacement) was a historical proposal. Current successor planning is DARKSTAR-HOST-01; migration and retirement remain pending.
 
 ## Related documents
 

@@ -23,10 +23,10 @@ Physical installation and operational validation are tracked separately.
 ### 1. Repository Accuracy
 
 - [x] Atlas v1 and Atlas v2 are clearly separated.
-- [x] The current operating system is recorded as Ubuntu Server 24.04.4 LTS.
+- [x] The historical operating system baseline is recorded as Ubuntu Server 24.04.4 LTS; December 12 access observed 24.04.5 LTS.
 - [x] Physical restoration, cleaning, and maintenance are recorded as complete.
 - [x] The current state is operational with the unattended-operation milestone complete.
-- [ ] Final component details, specifications, cost, and known limitations are recorded.
+- [ ] Final component details, specifications and known limitations are recorded.
 
 ### 2. Completed Physical Build
 
@@ -57,7 +57,7 @@ The owner confirms completion of all planned physical upgrades, cleaning, and ph
 - [x] Record Wi-Fi as the intentional Atlas v1 production network path.
 - [x] Record that no external wired adapter will be installed in Atlas v1.
 - [ ] Confirm the Wi-Fi address-assignment method.
-- [ ] Confirm SSH key-based administration from another LAN machine.
+- [x] Confirm SSH key-based administration from another LAN machine (December 12 scoped access check).
 - [x] Confirm the remote-access path without publishing addresses, keys, or fingerprints (owner-confirmed external SSH/remote-development acceptance).
 
 ### 5. Server-Duty Power Behavior
@@ -103,7 +103,6 @@ See [Atlas v1 Resilience Validation — 2026-09-07](evidence/atlas-v1-resilience
 ### 8. Closeout
 
 - [x] Physical repairs, upgrades, cleaning, and maintenance complete.
-- [ ] Record final project cost.
 - [ ] Add missing model and specification details for completed components.
 - [ ] Add a short rebuild-oriented hardware and host summary.
 - [ ] Review all public evidence for sensitive data.
@@ -151,7 +150,11 @@ Do not publish usernames, hostnames, addresses, MAC addresses, Wi-Fi details, se
 5. Measure temperatures and sustained-load behavior.
 6. Finish any remaining lid/suspend power-management checks; reboot and AC-restoration recovery are complete.
 7. Run extended reliability testing.
-8. Reconcile cost, final evidence, and known limitations.
+8. Reconcile final evidence, and known limitations.
 9. Tag the completed Atlas v1 platform baseline.
 
 Network and power-management changes can interrupt access. Atlas v1 remains on Wi-Fi; perform any related changes only when local recovery access is available.
+
+## Transition boundary
+
+The completed September milestone is not reopened. Retirement requires separately verified migration, recovery and owner authorization; no retirement is claimed.

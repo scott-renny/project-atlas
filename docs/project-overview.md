@@ -4,7 +4,7 @@
 
 Project Atlas documents the restoration and validation of a Dell Latitude E7250 as the Atlas v1 Ubuntu infrastructure server for the COC.
 
-Atlas v1 is the current laptop platform. Atlas v2 is the later 2U rack replacement and is outside this repository phase.
+Atlas v1 is the current laptop platform. Atlas v2 was a historical rack replacement proposal. DARKSTAR-HOST-01 is the planned successor; Atlas remains operational pending migration and retirement acceptance.
 
 ## Objectives
 
@@ -33,7 +33,7 @@ The audit showed that the primary LAN connection was Wi-Fi. No external wired-ne
 
 The owner confirms that the memory, cooling stand, local keyboard, external display path, replacement battery, and replacement bottom cover are installed. All cleaning and physical maintenance are also complete. Physical restoration and maintenance are therefore complete.
 
-This confirmation records installation, not unobserved technical test results. Component models, dates, costs, photographs, and validation evidence should be added where they are not yet recorded.
+This confirmation records installation, not unobserved technical test results. Component models, dates, photographs, and validation evidence should be added where they are not yet recorded.
 
 ## Storage Direction
 

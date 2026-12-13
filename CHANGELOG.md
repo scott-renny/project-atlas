@@ -2,6 +2,12 @@
 
 All notable Project Atlas updates are documented here.
 
+## 2026-12-13 — Repository reconciliation
+
+- Distinguished historical service evidence from December scoped SSH access.
+- Reconciled successor planning with DARKSTAR-HOST-01 and retained Atlas pending validated migration and retirement.
+- Removed public cost-record requirements; no live changes or new acceptance claimed.
+
 ## 2026-09-10 EDT / 2026-09-11 UTC — Nextcloud service acceptance
 
 - Linked completed COC Phase 9 and recorded Nextcloud security, recovery and reboot persistence acceptance on Atlas.

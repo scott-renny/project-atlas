@@ -6,7 +6,7 @@
 ![scope: Atlas v1](https://img.shields.io/badge/scope-Atlas%20v1-2563eb?style=flat-square)
 ![platform: Ubuntu Server](https://img.shields.io/badge/platform-Ubuntu%20Server-22d3ee?style=flat-square)
 
-[Architecture](ARCHITECTURE.md) · [License](LICENSE)
+[Architecture](ARCHITECTURE.md) · [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [License](LICENSE)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 Project Atlas documents the restoration and validation of a Dell Latitude E7250 originally used as the Ubuntu Server backbone for the COC. Atlas v1 remains the legacy server during the DARKSTAR transition; HOST-01 migration is planned, not complete.
 
-Atlas v1 is the laptop-based platform described in this repository. Atlas v2 is the later 2U rack replacement and is deliberately outside this phase.
+Atlas v1 is the laptop-based platform described in this repository. Atlas v2 was a historical 2U rack replacement proposal; the current transition instead plans DARKSTAR-HOST-01. No migration or retirement is claimed.
 
 ## Architecture
 
@@ -30,7 +30,7 @@ This repository covers the Atlas v1 host platform: hardware restoration, operati
 
 Detailed application configuration and broader COC architecture remain outside this repository. This phase does not add new services, redesign the COC, or introduce Atlas v2 requirements.
 
-## Confirmed Current State
+## Historical validated baseline
 
 The sanitized post-upgrade audit and September 2026 resilience validation confirm:
 
@@ -101,6 +101,8 @@ See [docs/evidence/atlas-v1-resilience-validation-2026-09-07.md](docs/evidence/a
 
 ## Current Repo Phase
 
+December 2026: preserve the operational legacy host pending validated migration, independent recovery planning and retirement authorization under DARKSTAR-GRC. The December 12 SSH check is the latest access evidence cited here; September service inventory is historical, not a current service health report.
+
 Atlas v1 is **operational; the September 7, 2026 unattended-operation milestone is complete and closed**. The owner also confirmed successful external-network SSH and remote-development acceptance. Optional evidence and additional validation follow-up do not reopen this milestone or imply those additional tests have passed.
 
 The Definition of Done is maintained in [docs/atlas-v1-completion.md](docs/atlas-v1-completion.md).
@@ -120,7 +122,7 @@ The terminal screenshots in the evidence gallery document the earlier Ubuntu 22.
 3. Record cooling stand and local display validation.
 4. Finish any remaining lid-close and suspend/hibernate checks for server duty.
 5. Complete an extended reliability test and document the outcome.
-6. Record final component details, cost, photographs, and known limitations.
+6. Record final component details, photographs, and known limitations.
 
 ## Storage Decision
 

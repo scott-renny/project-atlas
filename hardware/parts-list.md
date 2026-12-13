@@ -21,7 +21,7 @@ The owner confirms that every planned physical upgrade is complete.
 | Cooling stand | iCAN K5 Blue, five fans | Improve airflow | Installed | Temperature test pending |
 | Keyboard | HP 230, 3L1E7AA#ABA | Local maintenance | Installed | Operationally validated at Ubuntu console |
 | External monitor/display | Model not yet recorded | Local maintenance console | Installed | Operation evidence pending |
-| Replacement battery | Model not yet recorded | Restore battery function | Installed | Condition evidence pending |
+| Replacement battery | Model not yet recorded | Restore battery function | Installed | September resilience evidence recorded; current condition unverified |
 | Replacement bottom cover | Model not yet recorded | Restore protection and appearance | Installed | Owner-confirmed complete |
 
 ## Returned or Rejected Components
@@ -46,7 +46,7 @@ The owner confirms that every planned physical upgrade is complete.
 
 Physical work is complete. The following documentation and validation remain:
 
-1. Record missing models, installation dates, and costs.
+1. Record missing models and installation dates.
 2. Add sanitized photographs of the completed build.
 3. Validate SSD health and capacity.
 4. Validate cooling, display, battery, and continued Wi-Fi operation.

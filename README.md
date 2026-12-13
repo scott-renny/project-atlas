@@ -16,7 +16,7 @@
 
 ## Atlas v1 — Dell Latitude E7250 Infrastructure Server
 
-Project Atlas documents the restoration and validation of a Dell Latitude E7250 used as the Ubuntu Server backbone for the COC.
+Project Atlas documents the restoration and validation of a Dell Latitude E7250 originally used as the Ubuntu Server backbone for the COC. Atlas v1 remains the legacy server during the DARKSTAR transition; HOST-01 migration is planned, not complete.
 
 Atlas v1 is the laptop-based platform described in this repository. Atlas v2 is the later 2U rack replacement and is deliberately outside this phase.
 
@@ -60,7 +60,7 @@ Service names above are inventory and resilience evidence only; their detailed c
 
 Nextcloud 34.0.3 file access and sync is complete on Atlas, with Tailscale private access through a canonical HTTPS hostname and Caddy, tested Restic backup and database restore, Wazuh FIM alert validation, EICAR-tested ClamAV, working 2FA and outbound email, configured Windows 11 and Windows 10 clients, and successful reboot persistence. Galaxy S25 and Tab A11 Nextcloud onboarding are intentionally deferred and are not Phase 9 blockers.
 
-These service acceptance results come from the completed owner validation session. Detailed application operations belong in the [COC Phase 9 record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-09-nextcloud). Atlas v1 remains operational; this milestone does not reopen its hardware scope. On December 12, 2026, existing Nextcloud was selected as the planned staging service for the legacy Windows 10 migration to MAIN-01. The migration is deferred because the source workstation has no display; no staging upload or service change is confirmed.
+These service acceptance results come from the completed owner validation session. Detailed application operations belong in the [COC Phase 9 record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-09-nextcloud). Atlas v1 remains operational; this milestone does not reopen its hardware scope. On December 12, 2026, existing Nextcloud was selected as the planned staging service for the legacy Windows 10 migration to MAIN-01. That statement describes the December 12 planning record; consult subsequent commissioning and migration records for later progress.
 
 December 12, 2026: interactive SSH from the renamed Windows administration laptop passed over both LAN and the private overlay using the existing passphrase-protected key. Ubuntu 24.04.5 LTS and kernel 6.8.0-155 were observed at login. No server-side change or release upgrade was performed; this was a scoped access check, not a new service audit.
 

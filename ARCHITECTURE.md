@@ -113,3 +113,7 @@ Preserve the legacy host until successor acceptance and recovery requirements ar
 - [Resilience validation, 2026-09-07](docs/evidence/atlas-v1-resilience-validation-2026-09-07.md)
 - [Post-upgrade audit summary](docs/evidence/atlas-v1-after-audit.md)
 - [Hardware notes](hardware/)
+
+## Planned hardware lifecycle — December 18, 2026
+
+The legacy host remains operational. After independent recovery protection, successful HOST-01 service migration and the approved rollback period, assess the existing laptop for reuse in a dedicated recovery role rather than disposing of it. Verify hardware condition, safe power/reboot behavior, clean supported OS commissioning, new dedicated backup media and isolated management/restore tests. Preserve historical platform records; do not infer that prior Nextcloud or backup milestones represent current recoverability. Deployment details and recovery acceptance remain governed by private DARKSTAR-GRC. [Recovery lab plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/recovery-pilot.md). No live changes or purchases.

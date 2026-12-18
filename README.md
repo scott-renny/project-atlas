@@ -161,3 +161,7 @@ Public evidence must not expose usernames, hostnames, IP or MAC addresses, Wi-Fi
 ## License
 
 This project is licensed under the MIT License.
+
+## December 18 scoped monitoring checkpoint
+
+The legacy Atlas v1 manager remains operational. The Windows endpoint agent was upgraded to match the manager, registered under its standardized identity, validated with a controlled Sysmon alert and manager-side FIM scan records, and then connected through the existing private overlay. A manager metadata synchronization issue cleared after a controlled restart; stale endpoint registrations were removed only after replacement validation (disconnected obsolete desktop registration removal does not imply physical retirement). See the [sanitized LT-01 baseline](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md). n8n remains in use pending deliberate retirement; Kestra is recommended for future greenfield automation, not deployed. No Atlas retirement, broader health audit, independent restore or off-site monitoring validation is claimed.

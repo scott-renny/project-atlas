@@ -103,7 +103,7 @@ Preserve the legacy host until successor acceptance and recovery requirements ar
 - Wi-Fi is the only network path.
 - A single laptop is the single host. The battery provides short-duration backup only.
 - Optional follow-up evidence is **not** reported as passed: SSD health, idle and sustained-load temperatures, cooling-stand and local-display validation, lid-close and suspend/hibernate checks, and an extended reliability test.
-- Atlas v2 (2U rack replacement) was a historical proposal. Current successor planning is DARKSTAR-HOST-01; migration and retirement remain pending.
+- Atlas v2 (2U rack replacement) was a historical proposal. Current successor planning is [DARKSTAR-HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md), the consolidated shared homelab and centralized SOC/security host; migration and retirement remain pending.
 
 ## Related documents
 

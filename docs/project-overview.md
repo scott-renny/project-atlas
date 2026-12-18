@@ -4,7 +4,7 @@
 
 Project Atlas documents the restoration and validation of a Dell Latitude E7250 as the Atlas v1 Ubuntu infrastructure server for the COC.
 
-Atlas v1 is the current laptop platform. Atlas v2 was a historical rack replacement proposal. DARKSTAR-HOST-01 is the planned successor; Atlas remains operational pending migration and retirement acceptance.
+Atlas v1 is the current laptop platform. Atlas v2 was a historical rack replacement proposal. DARKSTAR-HOST-01 is the planned consolidated shared homelab and centralized SOC/security successor; Atlas remains operational pending migration and retirement acceptance.
 
 ## Objectives
 

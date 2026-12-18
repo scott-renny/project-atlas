@@ -16,7 +16,7 @@
 
 ## Atlas v1 — Dell Latitude E7250 Infrastructure Server
 
-Project Atlas documents the restoration and validation of a Dell Latitude E7250 originally used as the Ubuntu Server backbone for the COC. Atlas v1 remains the legacy server during the DARKSTAR transition; HOST-01 migration is planned, not complete.
+Project Atlas documents the restoration and validation of a Dell Latitude E7250 originally used as the Ubuntu Server backbone for the COC. Atlas v1 remains the legacy server during the DARKSTAR transition; Migration to HOST-01 (consolidated shared homelab services and centralized SOC/security) is planned, not complete.
 
 Atlas v1 is the laptop-based platform described in this repository. Atlas v2 was a historical 2U rack replacement proposal; the current transition instead plans DARKSTAR-HOST-01. No migration or retirement is claimed.
 

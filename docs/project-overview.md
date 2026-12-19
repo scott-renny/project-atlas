@@ -17,7 +17,7 @@ Atlas v1 is the current laptop platform. Atlas v2 was a historical rack replacem
 
 ## Scope
 
-This repository includes hardware assessment, completed physical upgrades, memory and storage decisions, cooling improvements, local console hardware, Wi-Fi network operation, host-platform validation, power resilience, temperatures, stability testing, and sanitized evidence.
+This repository includes hardware assessment, completed physical upgrades, memory and storage decisions, cooling improvements, local console hardware, wired and Wi-Fi network operation, host-platform validation, power resilience, temperatures, stability testing, and sanitized evidence.
 
 The repository may inventory services only when that evidence helps establish the host's current role. Detailed application configuration and the broader COC architecture are documented elsewhere.
 
@@ -27,7 +27,7 @@ This phase does not introduce Atlas v2 hardware requirements, new COC applicatio
 
 The supplied system audit identifies a Dell Latitude E7250 running Ubuntu Server 24.04.4 LTS with a 6.8.0-137-generic kernel, 16 GB of memory, and the retained Samsung system SSD. The host had 20 days of uptime at collection and was already operating as an infrastructure server.
 
-The audit showed that the primary LAN connection was Wi-Fi. No external wired-network adapter is installed, and one will not be added in Atlas v1. Wi-Fi is the intentional network path for this version; the lack of wired networking is an accepted Atlas v1 limitation.
+At the September audit, Wi-Fi was the sole operational LAN path. On December 19 an external USB 3.0 Gigabit Ethernet adapter was installed; Ethernet is now preferred with Wi-Fi fallback, verified through a controlled failover and timed recovery exercise. See the [scoped evidence](evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md).
 
 ## Physical Restoration Status
 

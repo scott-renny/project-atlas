@@ -2,6 +2,13 @@
 
 All notable Project Atlas updates are documented here.
 
+## 2026-12-19 — Wired access, storage recovery and IDS restoration
+
+- Installed native USB 3.0 Gigabit Ethernet; corrected Netplan route priorities with backed-up configuration and timed rollback; verified Wi-Fi failover and timed Ethernet restoration.
+- Recovered external ext4 media storage after USB interruption, preserving mount guard; verified filesystem and restored Docker/Hestia. Reclaimed ~213 GiB via owner-approved hardlink-aware cleanup.
+- Restored Suricata passive monitoring on Ethernet; configuration, packet capture, connectivity and active/enabled state verified.
+- Recorded residual storage/backup, capture and performance limitations; no successor deployment or broader audit. [Scoped evidence](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md).
+
 ## 2026-12-13 — Repository reconciliation
 
 - Distinguished historical service evidence from December scoped SSH access.

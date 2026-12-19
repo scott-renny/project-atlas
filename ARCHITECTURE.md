@@ -17,7 +17,7 @@ flowchart TB
 
     subgraph OS["Ubuntu Server 24.04.4 LTS"]
         SYSD["systemd<br/>atlas-power-watch.timer"]
-        NET["Wi-Fi network path<br/>(no wired adapter in v1)"]
+        NET["Wi-Fi network path<br/>(September historical baseline)"]
         UPD["Automated security updates<br/>deliberate upgrades and reboots"]
     end
 
@@ -51,7 +51,7 @@ flowchart TB
 |---|---|---|
 | Hardware | Dell Latitude E7250, i7-5600U (2 cores / 4 threads), 16 GB DDR3L | COC infrastructure server |
 | Storage | Samsung 256 GB M.2 2242 SATA SSD | System disk. A 1 TB 2280 drive was bought but does not fit the 2242 slot ([storage decision](hardware/storage-decision.md)) |
-| Network | Wi-Fi only | Intentional for v1. An external wired adapter will not be added in this version |
+| Network | Wi-Fi only at September audit | Superseded December 19 by USB Gigabit Ethernet primary and Wi-Fi fallback |
 | Operating system | Ubuntu Server 24.04.4 LTS | Host baseline |
 | Remote access | SSH, WireGuard, Tailscale | Private administration. External SSH and remote-development acceptance confirmed by the owner |
 | Containers | Docker | Production containers recover automatically via `unless-stopped` |
@@ -95,12 +95,12 @@ Preserve the legacy host until successor acceptance and recovery requirements ar
 
 - **Reuse before adding.** The resilience milestone used existing hardware (the battery) and native platform features (BIOS Wake on AC, systemd timers, Docker restart policies) rather than new tooling.
 - **Keep the SSD.** The existing 256 GB drive stays in service. A larger drive will be considered only if measured usage justifies it.
-- **Wi-Fi as the network path.** Accepted as a v1 limitation rather than adding a wired adapter.
+- **Wired primary, wireless fallback.** A USB Gigabit Ethernet adapter was added December 19, replacing the earlier Wi-Fi-only decision; retain native Netplan and the existing private-overlay path.
 - **Host platform only.** Service configuration stays with each service's own documentation, so this repository does not duplicate it.
 
 ## Known limitations
 
-- Wi-Fi is the only network path.
+- Integrated Ethernet remains unavailable; the USB adapter is primary and Wi-Fi fallback was tested for interface loss. Duplex, sustained throughput, gateway-only failures and post-change reboot remain unverified.
 - A single laptop is the single host. The battery provides short-duration backup only.
 - Optional follow-up evidence is **not** reported as passed: SSD health, idle and sustained-load temperatures, cooling-stand and local-display validation, lid-close and suspend/hibernate checks, and an extended reliability test.
 - Atlas v2 (2U rack replacement) was a historical proposal. Current successor planning is [DARKSTAR-HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md), the consolidated shared homelab and centralized SOC/security host; migration and retirement remain pending.
@@ -117,3 +117,17 @@ Preserve the legacy host until successor acceptance and recovery requirements ar
 ## Planned hardware lifecycle — December 18, 2026
 
 The legacy host remains operational. After independent recovery protection, successful HOST-01 service migration and the approved rollback period, assess the existing laptop for reuse in a dedicated recovery role rather than disposing of it. Verify hardware condition, safe power/reboot behavior, clean supported OS commissioning, new dedicated backup media and isolated management/restore tests. Preserve historical platform records; do not infer that prior Nextcloud or backup milestones represent current recoverability. Deployment details and recovery acceptance remain governed by private DARKSTAR-GRC. [Recovery lab plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/recovery-pilot.md). No live changes or purchases.
+
+## Current networking — December 19, 2026
+
+```mermaid
+flowchart LR
+  A["Atlas v1"] -->|"Metric 100; DHCP"| E["USB 3.0 Gigabit Ethernet (primary)"]
+  A -->|"Metric 600; static address"| W["Wi-Fi (fallback)"]
+  E --> G["LAN gateway"]
+  W --> G
+  E -.-> S["Suricata passive IDS"]
+  A --> T["Private overlay / SSH"]
+```
+
+See [scoped acceptance and recovery evidence](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md). The interface-down/up test verified routing fallback and timed recovery, not continuous security coverage on both paths or end-to-end high availability. The external media storage remains a separate dependency protected by the pre-start mount guard.

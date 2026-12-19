@@ -54,9 +54,10 @@ The owner confirms completion of all planned physical upgrades, cleaning, and ph
 
 - [x] Record that SSH was active during the audit.
 - [x] Record that WireGuard was active during the audit.
-- [x] Record Wi-Fi as the intentional Atlas v1 production network path.
-- [x] Record that no external wired adapter will be installed in Atlas v1.
-- [ ] Confirm the Wi-Fi address-assignment method.
+- [x] Record the original Wi-Fi-only baseline (superseded December 19).
+- [x] Install USB 3.0 Gigabit Ethernet and validate native driver, DHCP, preferred IPv4 routing, DNS and private-overlay SSH.
+- [x] Confirm the Wi-Fi address-assignment method (static) and higher-metric fallback.
+- [x] Verify software interface-down failover and timed restoration of Ethernet priority. Post-change reboot and sustained throughput not tested.
 - [x] Confirm SSH key-based administration from another LAN machine (December 12 scoped access check).
 - [x] Confirm the remote-access path without publishing addresses, keys, or fingerprints (owner-confirmed external SSH/remote-development acceptance).
 
@@ -145,7 +146,7 @@ Do not publish usernames, hostnames, addresses, MAC addresses, Wi-Fi details, se
 
 1. Record the installed physical component details.
 2. Validate local display access; keyboard validation is complete.
-3. Document the accepted Wi-Fi-only Atlas v1 network design and validate continued connectivity.
+3. Wired primary / Wi-Fi fallback validated December 19; see the [scoped evidence](evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md).
 4. Validate storage health and free space.
 5. Measure temperatures and sustained-load behavior.
 6. Finish any remaining lid/suspend power-management checks; reboot and AC-restoration recovery are complete.
@@ -153,7 +154,7 @@ Do not publish usernames, hostnames, addresses, MAC addresses, Wi-Fi details, se
 8. Reconcile final evidence, and known limitations.
 9. Tag the completed Atlas v1 platform baseline.
 
-Network and power-management changes can interrupt access. Atlas v1 remains on Wi-Fi; perform any related changes only when local recovery access is available.
+Network and power-management changes can interrupt access. Atlas v1 now prefers Ethernet with Wi-Fi fallback; keep a rollback path and local recovery access for disruptive network changes.
 
 ## Transition boundary
 

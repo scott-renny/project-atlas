@@ -43,7 +43,7 @@ The sanitized post-upgrade audit and September 2026 resilience validation confir
 | Operating system | Ubuntu Server 24.04.4 LTS |
 | Kernel | Linux 6.8.0-137-generic at audit |
 | Host role | COC infrastructure server |
-| Atlas v1 network | Wi-Fi; no external wired adapter will be added in this version |
+| Atlas v1 network | Wi-Fi at the September baseline; superseded December 19 by USB Gigabit Ethernet primary and Wi-Fi fallback |
 | Remote administration | SSH active |
 | Remote access | WireGuard and Tailscale present; external SSH/remote-development acceptance confirmed by the owner |
 | Container runtime | Docker active; production containers configured to recover automatically |
@@ -101,7 +101,7 @@ See [docs/evidence/atlas-v1-resilience-validation-2026-09-07.md](docs/evidence/a
 
 ## Current Repo Phase
 
-December 2026: preserve the operational legacy host pending validated migration, independent recovery planning and retirement authorization under DARKSTAR-GRC. The December 12 SSH check is the latest access evidence cited here; September service inventory is historical, not a current service health report.
+December 2026: preserve the operational legacy host pending validated migration, independent recovery planning and retirement authorization under DARKSTAR-GRC. December 19 access, wired networking and scoped storage/IDS recovery evidence is linked below; September service inventory is historical, not a current service health report.
 
 Atlas v1 is **operational; the September 7, 2026 unattended-operation milestone is complete and closed**. The owner also confirmed successful external-network SSH and remote-development acceptance. Optional evidence and additional validation follow-up do not reopen this milestone or imply those additional tests have passed.
 
@@ -112,6 +112,7 @@ The Definition of Done is maintained in [docs/atlas-v1-completion.md](docs/atlas
 - [Sanitized build and restoration photographs](docs/evidence/atlas-v1-build-evidence.md)
 - [Sanitized post-upgrade audit summary](docs/evidence/atlas-v1-after-audit.md)
 - [Atlas v1 resilience validation — 2026-09-07](docs/evidence/atlas-v1-resilience-validation-2026-09-07.md)
+- [Wired network, storage recovery and IDS restoration — 2026-12-19](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md)
 
 The terminal screenshots in the evidence gallery document the earlier Ubuntu 22.04 / 8 GB baseline. They are historical “before” evidence and are not the finished Atlas v1 state.
 
@@ -139,7 +140,7 @@ See [hardware/storage-decision.md](hardware/storage-decision.md).
 - Dell Latitude E7250 platform
 - Ubuntu Server host readiness
 - completed physical restoration
-- Wi-Fi network validation
+- Wired Ethernet and Wi-Fi fallback validation
 - cooling and reliability validation
 - unattended power recovery and graceful battery shutdown
 - local maintenance access
@@ -169,3 +170,7 @@ The legacy Atlas v1 manager remains operational. The Windows endpoint agent was 
 ## December 19 scoped monitoring follow-up
 
 MAIN-01 was enrolled with the existing manager and validated via the private overlay. A controlled manager restart resolved initial metadata/database and group-registration errors; the manager, indexer and dashboard reported active, both endpoint agents were active, and MAIN-01 FIM timestamps and subsequent alerts were received. No manual database edits or enrollment-listener changes. Subsequent controlled endpoint reboot passed: both endpoint agents remained active, central services active, fresh MAIN-01 FIM timestamps and 32 post-boot alerts verified. Broader assurance remains open. See the [owning workstation commissioning record](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md). Atlas remains the interim manager until the planned HOST-01 migration is separately validated.
+
+## December 19 wired networking and recovery
+
+USB 3.0 Gigabit Ethernet is now primary, with Wi-Fi retained as a higher-metric fallback. Native driver, IPv4 routing, Internet/DNS and private-overlay SSH were tested; a controlled interface-down/up exercise preserved access and restored primary routing. An unexpected external-media USB disconnect was recovered with offline ext4 verification and controlled repair; Docker and Hestia automation returned and approximately 213 GiB was reclaimed (98% → 92% utilization). Suricata was moved from its previously disruptive Wi-Fi capture path to passive Ethernet monitoring and is active/enabled. [Scoped acceptance record](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md) documents the incident, controls, limitations and rollback. Legacy dashboards are planned for retirement/modernization; no dashboard remediation or HOST-01 migration was performed.

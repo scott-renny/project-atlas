@@ -78,3 +78,7 @@ All notable Project Atlas updates are documented here.
 - Documented the Dell Latitude E7250 baseline.
 - Defined the restoration scope and initial success criteria.
 - Established SSH as the primary administration method.
+
+## December 19, 2026 — Scoped manager onboarding checkpoint
+
+- MAIN-01 manual enrollment, manager metadata recovery after controlled restart, and manager-side FIM/event delivery verified; LT-01 remained active. See the [MAIN-01 engineering record](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md). No Atlas migration, retirement, independent recovery or formal assurance claimed.

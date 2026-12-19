@@ -82,3 +82,5 @@ All notable Project Atlas updates are documented here.
 ## December 19, 2026 — Scoped manager onboarding checkpoint
 
 - MAIN-01 manual enrollment, manager metadata recovery after controlled restart, and manager-side FIM/event delivery verified; LT-01 remained active. See the [MAIN-01 engineering record](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md). No Atlas migration, retirement, independent recovery or formal assurance claimed.
+
+- Controlled MAIN-01 reboot follow-up: central services and endpoint agents active, post-boot integrity scan and 32 new alerts verified. No broader SOC assurance claimed.

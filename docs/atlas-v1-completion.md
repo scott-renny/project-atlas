@@ -159,3 +159,7 @@ Network and power-management changes can interrupt access. Atlas v1 now prefers 
 ## Transition boundary
 
 The completed September milestone is not reopened. Retirement requires separately verified migration, recovery and owner authorization; no retirement is claimed.
+
+### Ongoing production responsibilities — December 20
+
+The historical platform closeout does not end production maintenance. Atlas remains operational for an expected additional 8–12 months, until validated successor acceptance. Continue patching, security monitoring, recovery and governed changes; [December 20 monitoring and firewall evidence](evidence/atlas-v1-monitoring-firewall-2026-12-20.md) records scoped remediation, not comprehensive acceptance. [Major-version migration](https://github.com/scott-renny/project-atlas/issues/9) is scheduled as a separate planned project.

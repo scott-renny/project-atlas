@@ -2,6 +2,13 @@
 
 All notable Project Atlas updates are documented here.
 
+## 2026-12-20 — Monitoring integrity and transactional firewall maintenance
+
+- Filtered oversized sensor statistics from Wazuh decoding without removing raw sensor logs; timestamp-bounded decoder error checks returned zero.
+- Validated narrowly scoped detection tuning with two 16-test suites and live observations.
+- Replaced firewall chain mutation with validated transactions and tested rollback; IPv4/IPv6 policy unchanged, operational copies reconciled.
+- Continued production maintenance until successor acceptance. [Evidence](docs/evidence/atlas-v1-monitoring-firewall-2026-12-20.md) · [Planned Wazuh migration](https://github.com/scott-renny/project-atlas/issues/9); no package upgrade performed.
+
 ## 2026-12-19 — Wired access, storage recovery and IDS restoration
 
 - Installed native USB 3.0 Gigabit Ethernet; corrected Netplan route priorities with backed-up configuration and timed rollback; verified Wi-Fi failover and timed Ethernet restoration.

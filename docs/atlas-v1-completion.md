@@ -163,3 +163,7 @@ The completed September milestone is not reopened. Retirement requires separatel
 ### Ongoing production responsibilities — December 20
 
 The historical platform closeout does not end production maintenance. Atlas remains operational for an expected additional 8–12 months, until validated successor acceptance. Continue patching, security monitoring, recovery and governed changes; [December 20 monitoring and firewall evidence](evidence/atlas-v1-monitoring-firewall-2026-12-20.md) records scoped remediation, not comprehensive acceptance. [Major-version migration](https://github.com/scott-renny/project-atlas/issues/9) is scheduled as a separate planned project.
+
+## December 22, 2026 production maintenance checkpoint
+
+The later [production maintenance acceptance](evidence/atlas-v1-production-maintenance-2026-12-22.md) verifies controlled reboot, 19 containers, 15 protected services, scoped functional and security checks and approved cleanup. This does not reopen the September milestone or authorize hardware retirement. Independent recovery and successor acceptance remain required.

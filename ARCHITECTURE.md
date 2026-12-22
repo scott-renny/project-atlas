@@ -135,3 +135,7 @@ See [scoped acceptance and recovery evidence](docs/evidence/atlas-v1-wired-netwo
 ## Current monitoring architecture — December 21–22, 2026
 
 The security monitoring inventory above describes the historical audit. Wazuh 5 now uses native manager/indexer/dashboard components and a distinct local agent, with two remote endpoint agents on the approved private overlay. Backend listeners remain local; legacy transport and Filebeat are retired. See [production acceptance](docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+
+## Current production baseline — December 22, 2026
+
+The September service lists above are historical. Current host uses Docker/Compose, Caddy, Pi-hole, Nextcloud, the Hestia application stack and Dockge; legacy NetWatch remains operational with a dedicated restricted identity. Wazuh 5, Suricata, auditd, Fail2ban and ClamAV remain active. Legacy portal route removed; remaining proxy routes preserved. Retired monitoring/automation components are not part of this baseline. The host and media filesystems remain separate, with boot/mount checks retained. [Current scoped evidence](docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).

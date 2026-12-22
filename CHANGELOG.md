@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21 — Wazuh 5 production acceptance
+
+- Completed clean Wazuh 5 deployment, endpoint telemetry, native integration tests, retention reconciliation (21/21), reboot checks and targeted legacy cleanup. [Evidence](docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+- Retained restricted engineering references; independent recovery and ongoing patch/retention assurance remain open.
+
 All notable Project Atlas updates are documented here.
 
 ## 2026-12-20 — Monitoring integrity and transactional firewall maintenance

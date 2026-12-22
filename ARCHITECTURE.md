@@ -131,3 +131,7 @@ flowchart LR
 ```
 
 See [scoped acceptance and recovery evidence](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md). The interface-down/up test verified routing fallback and timed recovery, not continuous security coverage on both paths or end-to-end high availability. The external media storage remains a separate dependency protected by the pre-start mount guard.
+
+## Current monitoring architecture — December 21–22, 2026
+
+The security monitoring inventory above describes the historical audit. Wazuh 5 now uses native manager/indexer/dashboard components and a distinct local agent, with two remote endpoint agents on the approved private overlay. Backend listeners remain local; legacy transport and Filebeat are retired. See [production acceptance](docs/evidence/atlas-v1-wazuh5-2026-12-21.md).

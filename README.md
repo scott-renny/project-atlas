@@ -188,3 +188,7 @@ Atlas remains production infrastructure until its successor is accepted. Ongoing
 ## December 21–22 — full production maintenance acceptance
 
 Post-Wazuh maintenance, targeted application updates, legacy service retirement, retention tuning and controlled reboot passed scoped acceptance. Final root utilization 25% (161 GiB available); 19 running containers, 18 active images, two in-use volumes, 15 protected services active and zero failed units. The remaining legacy network visibility service and DNS dependency were preserved and hardened within scope. Atlas is still production; independent recovery, external storage capacity and ongoing maintenance remain open. [Detailed evidence](docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+
+## December 24 — storage optimization checkpoint
+
+December 24 interim storage optimization: 1,042.916 GiB (1.019 TiB) comparable net logical media reduction after counted additions; external volume utilization 92% → 63% (rounded df, ~300 GiB → 1.4 TiB available). Six of eight series and all 450 original oversized movie candidates accounted for; 37 episode mappings pending. Zero failed systemd units at checkpoint. Independent recovery, playback and final capacity reconciliation remain open. [Evidence and limitations](docs/evidence/atlas-v1-storage-optimization-2026-12-24.md).

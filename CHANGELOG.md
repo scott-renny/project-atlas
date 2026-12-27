@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26 — Suricata 8 scoped production acceptance
+
+- Migrated 7.0.3 → 8.0.9; 93.28% observed central telemetry reduction, controlled negative/positive detection and scoped maintenance recovery/rotation validation passed. 53,822 production rules restored; independent restore and IPS remain open. [Evidence](docs/evidence/atlas-v1-suricata8-2026-12-26.md).
+
+
 ## 2026-12-24 — Interim capacity optimization
 
 - Recorded 1,042.916 GiB comparable net logical reduction, external volume utilization 63% versus 92% baseline, and scoped episode/file reconciliation. Final recovery, playback and capacity review remain open. [Evidence](docs/evidence/atlas-v1-storage-optimization-2026-12-24.md).

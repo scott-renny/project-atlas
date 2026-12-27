@@ -139,3 +139,7 @@ The security monitoring inventory above describes the historical audit. Wazuh 5 
 ## Current production baseline — December 22, 2026
 
 The September service lists above are historical. Current host uses Docker/Compose, Caddy, Pi-hole, Nextcloud, the Hestia application stack and Dockge; legacy NetWatch remains operational with a dedicated restricted identity. Wazuh 5, Suricata, auditd, Fail2ban and ClamAV remain active. Legacy portal route removed; remaining proxy routes preserved. Retired monitoring/automation components are not part of this baseline. The host and media filesystems remain separate, with boot/mount checks retained. [Current scoped evidence](docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+
+## Current IDS architecture — December 26, 2026
+
+Suricata 8.0.9 operates as a passive AF_PACKET sensor on the primary wired interface. Selected EVE JSON events are consumed by the Wazuh local collector and indexed centrally; local diagnostic statistics are retained separately. A staged ET Open maintenance workflow validates rules, preserves local detections, performs live reload only when necessary, and uses a pending transaction marker for recovery. Scheduled rotation reopens event logs and collector continuity was verified. This is not an inline IPS, network-wide sensor or assurance of visibility on fallback/overlay/container interfaces. The existing access policy is unchanged. [Scoped acceptance](docs/evidence/atlas-v1-suricata8-2026-12-26.md).

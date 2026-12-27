@@ -192,3 +192,7 @@ Post-Wazuh maintenance, targeted application updates, legacy service retirement,
 ## December 24 — storage optimization checkpoint
 
 December 24 interim storage optimization: 1,042.916 GiB (1.019 TiB) comparable net logical media reduction after counted additions; external volume utilization 92% → 63% (rounded df, ~300 GiB → 1.4 TiB available). Six of eight series and all 450 original oversized movie candidates accounted for; 37 episode mappings pending. Zero failed systemd units at checkpoint. Independent recovery, playback and final capacity reconciliation remain open. [Evidence and limitations](docs/evidence/atlas-v1-storage-optimization-2026-12-24.md).
+
+## December 26 — Suricata 8 scoped production acceptance
+
+Upgraded the wired passive IDS to Suricata 8.0.9; observed central telemetry fell from 78,979 to 5,310 events across comparable 15-minute durations (93.28%, not traffic-normalized). Controlled benign detection passed (0 negative, 3 positive locally and centrally), production rules restored (53,822, zero failed/skipped), scheduled rotation and collector continuity verified, and daily maintenance enabled after a scoped recovery rehearsal. No firewall policy change or IPS activation. Independent recovery, first scheduled update, wider capture and reboot/retention assurance remain open. [Sanitized evidence](docs/evidence/atlas-v1-suricata8-2026-12-26.md).

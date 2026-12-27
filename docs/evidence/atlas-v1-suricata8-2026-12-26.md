@@ -36,3 +36,7 @@ Natural hourly rotation changed the EVE inode; both the sensor and Wazuh collect
 - MAIN-01 passive IDS remains a separate closeout; mobile LT-01 host detection/prevention assessment is a proposed follow-up, not a deployment or a completed control. Full compliance and estate-wide assurance are not claimed.
 
 Public evidence is sanitized: no live addressing, exact interface/host identifiers, raw payloads, credential data or private evidence paths are included. See the [engineering journal](https://scott-renny.github.io/journal/atlas-suricata8-production-acceptance.html).
+
+## December 27 follow-up
+
+The first unattended maintenance invocation returned exit 0 in 19 seconds; current engine reported 53,822 rules, zero failed/skipped. This closes the initial scheduled-execution observation only, not distinct changed-rule deployment/rollback, reboot or independent recovery. During the separate [MAIN-01 IDS test](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/operations/suricata-ids-acceptance-2026-12-27.md), Ethernet carrier was up and selected for internet routing, but the local subnet preferred Wi-Fi; explicit wired binding was used for only the controlled packets. Adapter reported gigabit half duplex; actual negotiation versus driver reporting remains to be verified. No persistent routing or firewall changes; Wi-Fi capture remains outside Atlas scope. MAIN-01 now has scoped passive IDS technical acceptance; no IPS.

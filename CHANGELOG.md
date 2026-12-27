@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27 — IDS maintenance follow-up
+
+- First scheduled rule maintenance exited successfully; 53,822 rules. Recorded local route preference and reported adapter duplex findings; no network changes. MAIN-01 passive IDS independently validated within scope; changed-rule failure/reboot/independent restore remain open.
+
+
 ## 2026-12-26 — Suricata 8 scoped production acceptance
 
 - Migrated 7.0.3 → 8.0.9; 93.28% observed central telemetry reduction, controlled negative/positive detection and scoped maintenance recovery/rotation validation passed. 53,822 production rules restored; independent restore and IPS remain open. [Evidence](docs/evidence/atlas-v1-suricata8-2026-12-26.md).

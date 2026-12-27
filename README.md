@@ -196,3 +196,7 @@ December 24 interim storage optimization: 1,042.916 GiB (1.019 TiB) comparable n
 ## December 26 — Suricata 8 scoped production acceptance
 
 Upgraded the wired passive IDS to Suricata 8.0.9; observed central telemetry fell from 78,979 to 5,310 events across comparable 15-minute durations (93.28%, not traffic-normalized). Controlled benign detection passed (0 negative, 3 positive locally and centrally), production rules restored (53,822, zero failed/skipped), scheduled rotation and collector continuity verified, and daily maintenance enabled after a scoped recovery rehearsal. No firewall policy change or IPS activation. Independent recovery, first scheduled update, wider capture and reboot/retention assurance remain open. [Sanitized evidence](docs/evidence/atlas-v1-suricata8-2026-12-26.md).
+
+## December 27 follow-up
+
+[Suricata 8 acceptance follow-up](docs/evidence/atlas-v1-suricata8-2026-12-26.md#december-27-follow-up): initial scheduled maintenance succeeded in 19 seconds, 53,822 rules; no changed-rule deployment claim. Local connected route preference and reported adapter duplex require separate investigation. Atlas remains production. [MAIN-01 IDS acceptance](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/operations/suricata-ids-acceptance-2026-12-27.md).

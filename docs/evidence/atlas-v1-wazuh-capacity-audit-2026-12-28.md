@@ -30,3 +30,7 @@ A simple stress scenario of eight security backing indices at the historical pea
 - Preserve the original local checksum evidence and private risk register. No raw records, source/destination details, individual signature definitions or operational paths are published.
 
 No rule, index, retention, service or production configuration changes were made; no restart or reboot performed.
+
+## Follow-up: connection attribution (same day)
+
+A complete ten-minute sample recovered 750 custom alert records across 57 observed transport tuples and 57 flow identifiers (13.16 records per observed flow on average). Live read-only socket inspection across host and running container network namespaces attributed 160 matching socket observations to one known containerized application; observations are not unique connections. A later snapshot captured 14 distinct socket tuples; all 14 matched central alert tuples in a bounded comparison (229 of 308 candidate alert documents). This is strong scoped application attribution, not direct NAT-table verification, proof of remote-destination trust, or an explanation for all historical alerts. Direct connection-tracking diagnostics were unavailable; no tooling installed to fill that gap. Retain detection and investigate application traffic context before any separately authorized per-flow alert-granularity test. No exclusion, policy change, process termination or service restart occurred.

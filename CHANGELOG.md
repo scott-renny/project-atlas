@@ -2,6 +2,7 @@
 
 ## 2026-12-28 — Wazuh capacity and retention audit
 
+- Follow-up attributed 14/14 captured connection tuples to a known containerized workload within a bounded central comparison. Direct NAT verification and remote traffic trust remain open; no rule changes.
 - Read-only index capacity, policy assignment and bounded event-volume assessment passed. Signature concentration requires separate investigation; no configuration changes. [Record](docs/evidence/atlas-v1-wazuh-capacity-audit-2026-12-28.md).
 
 ## 2026-12-28 — Selective IPS and central telemetry acceptance

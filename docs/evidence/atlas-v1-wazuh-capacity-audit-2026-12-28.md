@@ -1,6 +1,6 @@
 # Wazuh operational capacity and retention audit — December 28, 2026
 
-**Disposition:** Read-only scoped assessment completed; no production changes or formal assurance sign-off. Atlas v1 remains production until validated successor migration.
+**Disposition:** Initial read-only assessment completed; a separately authorized scoped detection change and live validation followed (see below). No formal assurance sign-off. Atlas v1 remains production until validated successor migration.
 
 ## Observed baseline
 
@@ -34,3 +34,13 @@ No rule, index, retention, service or production configuration changes were made
 ## Follow-up: connection attribution (same day)
 
 A complete ten-minute sample recovered 750 custom alert records across 57 observed transport tuples and 57 flow identifiers (13.16 records per observed flow on average). Live read-only socket inspection across host and running container network namespaces attributed 160 matching socket observations to one known containerized application; observations are not unique connections. A later snapshot captured 14 distinct socket tuples; all 14 matched central alert tuples in a bounded comparison (229 of 308 candidate alert documents). This is strong scoped application attribution, not direct NAT-table verification, proof of remote-destination trust, or an explanation for all historical alerts. Direct connection-tracking diagnostics were unavailable; no tooling installed to fill that gap. Retain detection and investigate application traffic context before any separately authorized per-flow alert-granularity test. No exclusion, policy change, process termination or service restart occurred.
+
+## Follow-up: controlled detection-granularity change (same day)
+
+Owner-authorized passive IDS tuning followed the application-attribution investigation. Isolated Suricata 8.0.9 runs used the same 71-packet synthetic capture in both baseline and candidate configurations, with no traffic transmitted. All five acceptance cases passed: three distinct positive flows remained detectable, including a long-running flow with periodic repeat alerts; both negative controls remained clear. The test produced 18 baseline versus 4 candidate alerts (77.78% synthetic reduction). No detection was disabled and no endpoint or application exclusion added.
+
+Production preflight verified the backup, candidate compatibility and available memory. At 07:56:57 EST the controlled ruleset reload completed; all 53,822 rules remained loaded with zero failed or skipped. Passive IDS and independent IPS process identities were unchanged, protected services remained active, and no reboot, restart, firewall or IPS change occurred. The original signature and verified rollback evidence were retained.
+
+Initial production observation through 07:58:36 EST found 24 local and 24 indexed revised-signature alerts, with 22 distinct exact local/central correlation keys and 15 observed flow IDs centrally. The central search returned 32 candidate documents; 24 passed the source-time and revision checks. Green indexer and no failed units. This supports live detection and delivery, not proof of complete one-to-one record reconciliation or a sustained production reduction.
+
+**Disposition:** scoped deployment and initial live delivery passed; minimum 24-hour effectiveness observation remains open, including rate/flow comparisons, scheduled maintenance persistence, and investigation of unexplained matching differences. Destination trust and full false-positive assessment remain open. No risk acceptance, blanket detection suppression or independent recovery claim. Raw operational identifiers, rule implementation and detailed evidence remain restricted.

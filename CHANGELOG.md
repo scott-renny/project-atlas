@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28 — Wazuh capacity and retention audit
+
+- Read-only index capacity, policy assignment and bounded event-volume assessment passed. Signature concentration requires separate investigation; no configuration changes. [Record](docs/evidence/atlas-v1-wazuh-capacity-audit-2026-12-28.md).
+
 ## 2026-12-28 — Selective IPS and central telemetry acceptance
 
 - Scoped Linux prevention and central Windows telemetry correlation passed; final collection continuity verified within sample, longer outages and independent recovery open. [Record](docs/evidence/atlas-v1-selective-ips-2026-12-27.md).

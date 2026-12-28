@@ -204,3 +204,5 @@ Upgraded the wired passive IDS to Suricata 8.0.9; observed central telemetry fel
 ## Latest security acceptance
 
 - [Selective IPS and central telemetry acceptance — 2026-12-28](docs/evidence/atlas-v1-selective-ips-2026-12-27.md) — scoped technical acceptance; broader assurance, retention and recovery remain open.
+
+[December 28 Wazuh capacity and retention assessment](docs/evidence/atlas-v1-wazuh-capacity-audit-2026-12-28.md) — read-only scope; retention effectiveness and signature review remain open.

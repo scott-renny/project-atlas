@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28 — Selective IPS and central telemetry acceptance
+
+- Scoped Linux prevention and central Windows telemetry correlation passed; final collection continuity verified within sample, longer outages and independent recovery open. [Record](docs/evidence/atlas-v1-selective-ips-2026-12-27.md).
+
 ## 2026-12-27 — IDS maintenance follow-up
 
 - First scheduled rule maintenance exited successfully; 53,822 rules. Recorded local route preference and reported adapter duplex findings; no network changes. MAIN-01 passive IDS independently validated within scope; changed-rule failure/reboot/independent restore remain open.

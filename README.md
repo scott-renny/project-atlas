@@ -200,3 +200,7 @@ Upgraded the wired passive IDS to Suricata 8.0.9; observed central telemetry fel
 ## December 27 follow-up
 
 [Suricata 8 acceptance follow-up](docs/evidence/atlas-v1-suricata8-2026-12-26.md#december-27-follow-up): initial scheduled maintenance succeeded in 19 seconds, 53,822 rules; no changed-rule deployment claim. Local connected route preference and reported adapter duplex require separate investigation. Atlas remains production. [MAIN-01 IDS acceptance](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/operations/suricata-ids-acceptance-2026-12-27.md).
+
+## Latest security acceptance
+
+- [Selective IPS and central telemetry acceptance — 2026-12-28](docs/evidence/atlas-v1-selective-ips-2026-12-27.md) — scoped technical acceptance; broader assurance, retention and recovery remain open.

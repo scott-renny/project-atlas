@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-29 — Interim IDS effectiveness and governed IPS reconciliation
+
+- Equal 22.371-hour windows: targeted alerts reduced 87.98%, Atlas alert volume 40.81%; other alerts changed 1.06%. Scheduled maintenance preserved the tuned rule; full observation and collection completeness remain open. [Record](docs/evidence/atlas-v1-wazuh-capacity-audit-2026-12-28.md).
+- Independent IPS governance detected three upstream metadata differences. Owner-reviewed reconciliation preserved ten blocking rules and inline capture; audit and service health passed. [Record](docs/evidence/atlas-v1-selective-ips-2026-12-27.md).
+
 ## 2026-12-28 — Wazuh capacity and retention audit
 
 - Separately authorized passive IDS alert-granularity change: 5/5 isolated tests passed (18 to 4 synthetic alerts); full production ruleset preserved, controlled reload and initial local-to-central detection verified. 24-hour effectiveness and scheduled maintenance persistence remain open.

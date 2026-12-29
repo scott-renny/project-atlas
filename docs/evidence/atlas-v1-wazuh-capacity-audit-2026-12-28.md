@@ -44,3 +44,18 @@ Production preflight verified the backup, candidate compatibility and available 
 Initial production observation through 07:58:36 EST found 24 local and 24 indexed revised-signature alerts, with 22 distinct exact local/central correlation keys and 15 observed flow IDs centrally. The central search returned 32 candidate documents; 24 passed the source-time and revision checks. Green indexer and no failed units. This supports live detection and delivery, not proof of complete one-to-one record reconciliation or a sustained production reduction.
 
 **Disposition:** scoped deployment and initial live delivery passed; minimum 24-hour effectiveness observation remains open, including rate/flow comparisons, scheduled maintenance persistence, and investigation of unexplained matching differences. Destination trust and full false-positive assessment remain open. No risk acceptance, blanket detection suppression or independent recovery claim. Raw operational identifiers, rule implementation and detailed evidence remain restricted.
+
+## December 29 — Interim production effectiveness and maintenance
+
+Equal-duration, time-aligned indexed-event windows (22.371 hours each; 93.21% of planned 24 hours) recorded:
+
+| Measure (Atlas) | Before | After | Observed reduction |
+|---|---:|---:|---:|
+| Targeted signature alerts | 102,710 | 12,343 | 87.98% |
+| All Suricata alerts | 224,624 | 132,965 | 40.81% |
+| Other signature alerts | 121,914 | 120,622 | 1.06% |
+| Suricata event records | 461,604 | 372,534 | 19.30% |
+
+The latest 100 targeted alert records used the revised signature and represented 50 distinct sampled flow IDs. The scheduled passive IDS maintenance completed successfully and the rule checksum persisted; 53,855 rules loaded, none failed/skipped. The reported index storage was 16.148 GiB, root filesystem 34% utilized, memory available 6.0 GiB, swap 2.2 GiB occupied. These are snapshots, not proof of CPU/storage savings, complete delivery or workload equivalence. The comparison uses an indexed-time cutoff with a two-minute ingestion allowance, not comprehensive source-time accounting. Full 24-hour observation, traffic context and per-flow/collection completeness remain open.
+
+The same checkpoint revealed the independent IPS governance control had correctly flagged upstream signature drift. A separate owner-authorized metadata-only review and controlled reconciliation passed; see [IPS record](atlas-v1-selective-ips-2026-12-27.md). No automatic promotion or new enforcement was enabled.

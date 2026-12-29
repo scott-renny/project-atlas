@@ -25,3 +25,11 @@ Linux prevention remains selective, with fail-open availability behavior and no 
 [MAIN-01 acceptance](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/operations/selective-ips-acceptance-2026-12-27.md) · [LT-01 acceptance](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/security-hardening-2026-12-28.md) · [Program summary](https://github.com/scott-renny/darkstar-labs/blob/main/docs/security-maintenance-closeout-2026-12-28.md).
 
 Raw evidence is retained privately on operational systems; this public record excludes addresses, identifiers, rules, detailed paths and raw data.
+
+## December 29 — Scheduled governance drift detection and reconciliation
+
+Scheduled passive IDS maintenance completed successfully. A subsequent independent IPS governance audit returned review required for three of ten approved upstream signatures; all ten local blocking rules and the approved manifest matched their previous integrity checks. The inline service remained running. Review established the three upstream differences were metadata-only; the owner approved exact reconciliation. No matching conditions, rule actions or signature revisions changed. Seven rules remained unchanged, eight governance self-tests passed, and the complete candidate configuration loaded ten rules with zero failures/skips. The configuration test was not an inline blocking test.
+
+The approved artifacts were backed up, updated and reloaded through the live IPS control interface. Inline capture mode, ten-rule inventory, both sensor process identities and configuration were preserved. The governance audit returned success, both integrity checks passed, all protected services were active and zero units remained failed. The failure was not cleared without review. No firewall change, automatic promotion, sensor restart or reboot occurred.
+
+Disposition: scoped drift detection and metadata reconciliation passed. No new live positive/negative blocking test, failure rollback execution, independent restore, broader traffic coverage or future maintenance guarantee is claimed. Source details and approval artifacts remain restricted.

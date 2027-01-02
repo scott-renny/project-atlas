@@ -1,24 +1,24 @@
 <div align="center">
 
-# Project legacy server
+# Project Atlas
 ### Infrastructure Server · Reliability · Recovery
 
-![scope: legacy server](https://img.shields.io/badge/scope-legacy server%20v1-2563eb?style=flat-square)
+![scope: historical infrastructure host](https://img.shields.io/badge/scope-historical%20infrastructure%20host-2563eb?style=flat-square)
 ![platform: Ubuntu Server](https://img.shields.io/badge/platform-Ubuntu%20Server-22d3ee?style=flat-square)
 
 [Architecture](ARCHITECTURE.md) · [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [License](LICENSE)
 
 </div>
 
-[legacy server — Dell Latitude E7250 Infrastructure Server](#atlas-v1--dell-latitude-e7250-infrastructure-server) · [Architecture](#architecture) · [Repository Scope](#repository-scope) · [Confirmed Current State](#confirmed-current-state) · [Phase 9 service acceptance — September 10/11, 2026](#phase-9-service-acceptance--september-1011-2026) · [Physical Upgrade Status](#physical-upgrade-status)
+[Historical infrastructure host — Dell Latitude E7250](#historical-infrastructure-host--dell-latitude-e7250-infrastructure-server) · [Architecture](#architecture) · [Repository Scope](#repository-scope) · [Confirmed Current State](#confirmed-current-state) · [Phase 9 service acceptance — September 10/11, 2026](#phase-9-service-acceptance--september-1011-2026) · [Physical Upgrade Status](#physical-upgrade-status)
 
 ---
 
-## legacy server — Dell Latitude E7250 Infrastructure Server
+## Historical infrastructure host — Dell Latitude E7250 Infrastructure Server
 
-Project legacy server documents the restoration and validation of a Dell Latitude E7250 originally used as the Ubuntu Server backbone for the COC. legacy server remains the legacy server during the DARKSTAR transition; migration to planned shared-services host (consolidated shared homelab services and centralized SOC/security) is planned, not complete.
+Project Atlas documents the restoration and validation of a Dell Latitude E7250 originally used as the Ubuntu Server backbone for the former COC environment. The host remains in production during the DARKSTAR transition. Migration to the planned consolidated shared-services platform, including centralized SOC and security services, is planned but has not been completed or accepted.
 
-legacy server is the laptop-based platform described in this repository. historical rack-server proposal was a historical 2U rack replacement proposal; the current transition instead plans planned shared-services host. The owner has reserved the legacy server physical hardware for a conditional future dedicated recovery role, after independent pre-migration protection, accepted planned shared-services host service migration and approved rollback expiry/legacy-role retirement. No migration, retirement, disk sanitization or repurpose is claimed.
+This repository covers the laptop-based legacy platform. A historical 2U rack-server proposal was considered, but the current transition instead plans a consolidated shared-services platform. The physical laptop may eventually take on a dedicated recovery role, but only after independent pre-migration protection, accepted service migration, and approved rollback and retirement gates. No migration, retirement, disk sanitization or repurposing is claimed.
 
 ## Architecture
 
@@ -26,7 +26,7 @@ The host platform design, including the power-recovery flow, is in [ARCHITECTURE
 
 ## Repository Scope
 
-This repository covers the legacy server host platform: hardware restoration, operating-system baseline, networking readiness, cooling, local maintenance access, reliability testing, power resilience, and sanitized evidence.
+This repository covers the legacy infrastructure host platform: hardware restoration, operating-system baseline, networking readiness, cooling, local maintenance access, reliability testing, power resilience, and sanitized evidence.
 
 Detailed application configuration and broader COC architecture remain outside this repository. This phase does not add new services, redesign the COC, or introduce historical rack-server proposal requirements.
 
@@ -60,7 +60,7 @@ Service names above are inventory and resilience evidence only; their detailed c
 
 Nextcloud 34.0.3 file access and sync is complete on legacy server, with Tailscale private access through a canonical HTTPS hostname and Caddy, tested Restic backup and database restore, Wazuh FIM alert validation, EICAR-tested ClamAV, working 2FA and outbound email, configured Windows 11 and Windows 10 clients, and successful reboot persistence. Galaxy S25 and Tab A11 Nextcloud onboarding are intentionally deferred and are not Phase 9 blockers.
 
-These service acceptance results come from the completed owner validation session. Detailed application operations belong in the [COC Phase 9 record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-09-nextcloud). legacy server remains operational; this milestone does not reopen its hardware scope. On December 12, 2026, existing Nextcloud was selected as the planned staging service for the legacy Windows 10 migration to primary Linux workstation. That statement describes the December 12 planning record; consult subsequent commissioning and migration records for later progress.
+These service acceptance results come from the completed owner validation session. Detailed application operations belong in the [COC Phase 9 record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-09-nextcloud). the legacy host remains operational; this milestone does not reopen its hardware scope. On December 12, 2026, existing Nextcloud was selected as the planned staging service for the legacy Windows 10 migration to primary Linux workstation. That statement describes the December 12 planning record; consult subsequent commissioning and migration records for later progress.
 
 December 12, 2026: interactive SSH from the renamed Windows administration laptop passed over both LAN and the private overlay using the existing passphrase-protected key. Ubuntu 24.04.5 LTS and kernel 6.8.0-155 were observed at login. No server-side change or release upgrade was performed; this was a scoped access check, not a new service audit.
 
@@ -103,7 +103,7 @@ See [docs/evidence/atlas-v1-resilience-validation-2026-09-07.md](docs/evidence/a
 
 December 2026: preserve the operational legacy host pending validated migration, independent recovery planning and retirement authorization under DARKSTAR-GRC. December 19 access, wired networking and scoped storage/IDS recovery evidence is linked below; September service inventory is historical, not a current service health report.
 
-legacy server is **operational; the September 7, 2026 unattended-operation milestone is complete and closed**. The owner also confirmed successful external-network SSH and remote-development acceptance. Optional evidence and additional validation follow-up do not reopen this milestone or imply those additional tests have passed.
+the legacy host is **operational; the September 7, 2026 unattended-operation milestone is complete and closed**. The owner also confirmed successful external-network SSH and remote-development acceptance. Optional evidence and additional validation follow-up do not reopen this milestone or imply those additional tests have passed.
 
 The Definition of Done is maintained in [docs/atlas-v1-completion.md](docs/atlas-v1-completion.md).
 
@@ -135,7 +135,7 @@ See [hardware/storage-decision.md](hardware/storage-decision.md).
 
 ## Project Boundaries
 
-### legacy server
+### Legacy host
 
 - Dell Latitude E7250 platform
 - Ubuntu Server host readiness
@@ -165,29 +165,29 @@ This project is licensed under the MIT License.
 
 ## December 18 scoped monitoring checkpoint
 
-The legacy server manager remains operational. The Windows endpoint agent was upgraded to match the manager, registered under its standardized identity, validated with a controlled Sysmon alert and manager-side FIM scan records, and then connected through the existing private overlay. A manager metadata synchronization issue cleared after a controlled restart; stale endpoint registrations were removed only after replacement validation (disconnected obsolete desktop registration removal does not imply physical retirement). See the Windows endpoint baseline. Project Daedalus and n8n are retired by owner decision effective December 18, 2026; physical decommissioning remains unverified, and historical records and required data must be preserved. [Kestra Core OSS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is selected for future automation on the separate planned automation host; it is not deployed. No legacy server retirement, broader health audit, independent restore or off-site monitoring validation is claimed.
+The central security manager on the legacy host remains operational. The Windows endpoint agent was upgraded to match the manager, registered under its standardized identity, validated with a controlled Sysmon alert and manager-side FIM scan records, and then connected through the existing private overlay. A manager metadata synchronization issue cleared after a controlled restart; stale endpoint registrations were removed only after replacement validation (disconnected obsolete desktop registration removal does not imply physical retirement). See the Windows endpoint baseline. Project Daedalus and n8n are retired by owner decision effective December 18, 2026; physical decommissioning remains unverified, and historical records and required data must be preserved. [Kestra Core OSS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is selected for future automation on the separate planned automation platform; it is not deployed. No legacy server retirement, broader health audit, independent restore or off-site monitoring validation is claimed.
 
 ## December 19 scoped monitoring follow-up
 
-primary Linux workstation was enrolled with the existing manager and validated via the private overlay. A controlled manager restart resolved initial metadata/database and group-registration errors; the manager, indexer and dashboard reported active, both endpoint agents were active, and primary Linux workstation FIM timestamps and subsequent alerts were received. No manual database edits or enrollment-listener changes. Subsequent controlled endpoint reboot passed: both endpoint agents remained active, central services active, fresh primary Linux workstation FIM timestamps and 32 post-boot alerts verified. Broader assurance remains open. See the primary Linux workstation commissioning record. legacy server remains the interim manager until the planned planned shared-services host migration is separately validated.
+primary Linux workstation was enrolled with the existing manager and validated via the private overlay. A controlled manager restart resolved initial metadata/database and group-registration errors; the manager, indexer and dashboard reported active, both endpoint agents were active, and primary Linux workstation FIM timestamps and subsequent alerts were received. No manual database edits or enrollment-listener changes. Subsequent controlled endpoint reboot passed: both endpoint agents remained active, central services active, fresh primary Linux workstation FIM timestamps and 32 post-boot alerts verified. Broader assurance remains open. See the primary Linux workstation commissioning record. legacy server remains the interim manager until the planned shared-services platform migration is separately validated.
 
 ## December 19 wired networking and recovery
 
-USB 3.0 Gigabit Ethernet is now primary, with Wi-Fi retained as a higher-metric fallback. Native driver, IPv4 routing, Internet/DNS and private-overlay SSH were tested; a controlled interface-down/up exercise preserved access and restored primary routing. An unexpected external-media USB disconnect was recovered with offline ext4 verification and controlled repair; Docker and Hestia automation returned and approximately 213 GiB was reclaimed (98% → 92% utilization). Suricata was moved from its previously disruptive Wi-Fi capture path to passive Ethernet monitoring and is active/enabled. [Scoped acceptance record](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md) documents the incident, controls, limitations and rollback. Legacy dashboards are planned for retirement/modernization; no dashboard remediation or planned shared-services host migration was performed.
+USB 3.0 Gigabit Ethernet is now primary, with Wi-Fi retained as a higher-metric fallback. Native driver, IPv4 routing, Internet/DNS and private-overlay SSH were tested; a controlled interface-down/up exercise preserved access and restored primary routing. An unexpected external-media USB disconnect was recovered with offline ext4 verification and controlled repair; Docker and Hestia automation returned and approximately 213 GiB was reclaimed (98% → 92% utilization). Suricata was moved from its previously disruptive Wi-Fi capture path to passive Ethernet monitoring and is active/enabled. [Scoped acceptance record](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md) documents the incident, controls, limitations and rollback. Legacy dashboards are planned for retirement/modernization; no dashboard remediation or planned shared-services platform migration was performed.
 
 ## December 20 — operational monitoring and firewall maintenance
 
-[Scoped validation record](docs/evidence/atlas-v1-monitoring-firewall-2026-12-20.md): corrected a recurring JSON decoder error, tuned narrowly bounded expected discovery detections, and replaced the firewall's nontransactional implementation without changing the effective access policy. Both IPv4 and IPv6 policy equivalence, rollback and service health were verified. The legacy server remains production infrastructure for the expected 8–12-month transition, until the successor is implemented, validated and accepted. The December 20 work preceded the separate [Wazuh 5 production acceptance](docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+[Scoped validation record](docs/evidence/atlas-v1-monitoring-firewall-2026-12-20.md): corrected a recurring JSON decoder error, tuned narrowly bounded expected discovery detections, and replaced the firewall's nontransactional implementation without changing the effective access policy. Both IPv4 and IPv6 policy equivalence, rollback and service health were verified. The the legacy host remains production infrastructure for the expected 8–12-month transition, until the successor is implemented, validated and accepted. The December 20 work preceded the separate [Wazuh 5 production acceptance](docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
 
 ## December 21–22 — Wazuh 5 production acceptance
 
 The owner completed a clean, coordinated Wazuh 5.0.0 deployment on legacy server, primary Linux workstation and Windows endpoint, with final acceptance on December 22 UTC (December 21 local). All three agents delivered fresh telemetry, the central cluster was healthy, and scoped antivirus and network-sensor ingestion tests passed. All 21 inspected retention assignments were verified after reconciliation. The historical Wazuh 4/Filebeat stack and identified migration artifacts were retired; earlier custom detection definitions are reference material, not deployed Wazuh 5 detection content.
 
-The legacy server remains production infrastructure until its successor is accepted. Ongoing work includes independently recoverable backups, coordinated signed package updates, observed retention rollover/expiry, and further version-specific detection validation. [Sanitized acceptance evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md) · [Technical journal](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html).
+The the legacy host remains in production infrastructure until its successor is commissioned, validated and accepted. Ongoing work includes independently recoverable backups, coordinated signed package updates, observed retention rollover/expiry, and further version-specific detection validation. [Sanitized acceptance evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md) · [Technical journal](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html).
 
 ## December 21–22 — full production maintenance acceptance
 
-Post-Wazuh maintenance, targeted application updates, legacy service retirement, retention tuning and controlled reboot passed scoped acceptance. Final root utilization 25% (161 GiB available); 19 running containers, 18 active images, two in-use volumes, 15 protected services active and zero failed units. The remaining legacy network visibility service and DNS dependency were preserved and hardened within scope. legacy server is still production; independent recovery, external storage capacity and ongoing maintenance remain open. [Detailed evidence](docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+Post-Wazuh maintenance, targeted application updates, legacy service retirement, retention tuning and controlled reboot passed scoped acceptance. Final root utilization 25% (161 GiB available); 19 running containers, 18 active images, two in-use volumes, 15 protected services active and zero failed units. The remaining legacy network visibility service and DNS dependency were preserved and hardened within scope. the legacy host remains in production; independent recovery, external storage capacity and ongoing maintenance remain open. [Detailed evidence](docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
 
 ## December 24 — storage optimization checkpoint
 

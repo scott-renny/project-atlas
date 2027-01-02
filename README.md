@@ -43,7 +43,7 @@ The sanitized post-upgrade audit and September 2026 resilience validation confir
 | Operating system | Ubuntu Server 24.04.4 LTS |
 | Kernel | Linux 6.8.0-137-generic at audit |
 | Host role | COC infrastructure server |
-| legacy server network | Wi-Fi at the September baseline; superseded December 19 by USB Gigabit Ethernet primary and Wi-Fi fallback |
+| legacy host network | Wi-Fi at the September baseline; superseded December 19 by USB Gigabit Ethernet primary and Wi-Fi fallback |
 | Remote administration | SSH active |
 | Remote access | WireGuard and Tailscale present; external SSH/remote-development acceptance confirmed by the owner |
 | Container runtime | Docker active; production containers configured to recover automatically |
@@ -58,7 +58,7 @@ Service names above are inventory and resilience evidence only; their detailed c
 
 ## Phase 9 service acceptance — September 10/11, 2026
 
-Nextcloud 34.0.3 file access and sync is complete on legacy server, with Tailscale private access through a canonical HTTPS hostname and Caddy, tested Restic backup and database restore, Wazuh FIM alert validation, EICAR-tested ClamAV, working 2FA and outbound email, configured Windows 11 and Windows 10 clients, and successful reboot persistence. Galaxy S25 and Tab A11 Nextcloud onboarding are intentionally deferred and are not Phase 9 blockers.
+Nextcloud 34.0.3 file access and sync is complete on legacy host, with Tailscale private access through a canonical HTTPS hostname and Caddy, tested Restic backup and database restore, Wazuh FIM alert validation, EICAR-tested ClamAV, working 2FA and outbound email, configured Windows 11 and Windows 10 clients, and successful reboot persistence. Galaxy S25 and Tab A11 Nextcloud onboarding are intentionally deferred and are not Phase 9 blockers.
 
 These service acceptance results come from the completed owner validation session. Detailed application operations belong in the [COC Phase 9 record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-09-nextcloud). the legacy host remains operational; this milestone does not reopen its hardware scope. On December 12, 2026, existing Nextcloud was selected as the planned staging service for the legacy Windows 10 migration to primary Linux workstation. That statement describes the December 12 planning record; consult subsequent commissioning and migration records for later progress.
 
@@ -81,11 +81,11 @@ Completion above records installation status. Validation results remain separate
 
 ## Reliability and Unattended Operation
 
-Before a three-week period away from home to support a new site and train managers and team leads, legacy server was specifically validated for unattended operation rather than expanded with new features.
+Before a three-week period away from home to support a new site and train managers and team leads, legacy host was specifically validated for unattended operation rather than expanded with new features.
 
 The September 7, 2026 resilience milestone proved that:
 
-- a normal reboot returns legacy server to an administrable state;
+- a normal reboot returns legacy host to an administrable state;
 - restoring AC power after a shutdown causes the system to boot automatically without a physical power-button press;
 - the laptop battery can act as a short-duration built-in UPS;
 - `atlas-power-watch.timer` checks AC and battery state every minute and cleanly shuts down the host at 35% or below when AC is absent;
@@ -111,10 +111,10 @@ The Definition of Done is maintained in [docs/atlas-v1-completion.md](docs/atlas
 
 - [Sanitized build and restoration photographs](docs/evidence/atlas-v1-build-evidence.md)
 - [Sanitized post-upgrade audit summary](docs/evidence/atlas-v1-after-audit.md)
-- [legacy server resilience validation — 2026-09-07](docs/evidence/atlas-v1-resilience-validation-2026-09-07.md)
+- [legacy host resilience validation — 2026-09-07](docs/evidence/atlas-v1-resilience-validation-2026-09-07.md)
 - [Wired network, storage recovery and IDS restoration — 2026-12-19](docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md)
 
-The terminal screenshots in the evidence gallery document the earlier Ubuntu 22.04 / 8 GB baseline. They are historical “before” evidence and are not the finished legacy server state.
+The terminal screenshots in the evidence gallery document the earlier Ubuntu 22.04 / 8 GB baseline. They are historical “before” evidence and are not the finished legacy host state.
 
 ## Optional Follow-up — Non-blocking
 
@@ -127,7 +127,7 @@ The terminal screenshots in the evidence gallery document the earlier Ubuntu 22.
 
 ## Storage Decision
 
-A WD Blue SA510 1 TB M.2 SATA SSD was evaluated but found to use the 2280 form factor. legacy server uses a 2242 mounting position, so the replacement drive was not installed.
+A WD Blue SA510 1 TB M.2 SATA SSD was evaluated but found to use the 2280 form factor. legacy host uses a 2242 mounting position, so the replacement drive was not installed.
 
 The operational Samsung 256 GB M.2 2242 SATA SSD remains in service. A larger compatible SSD will only be considered if measured usage justifies the cost.
 
@@ -165,11 +165,11 @@ This project is licensed under the MIT License.
 
 ## December 18 scoped monitoring checkpoint
 
-The central security manager on the legacy host remains operational. The Windows endpoint agent was upgraded to match the manager, registered under its standardized identity, validated with a controlled Sysmon alert and manager-side FIM scan records, and then connected through the existing private overlay. A manager metadata synchronization issue cleared after a controlled restart; stale endpoint registrations were removed only after replacement validation (disconnected obsolete desktop registration removal does not imply physical retirement). See the Windows endpoint baseline. Project Daedalus and n8n are retired by owner decision effective December 18, 2026; physical decommissioning remains unverified, and historical records and required data must be preserved. [Kestra Core OSS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is selected for future automation on the separate planned automation platform; it is not deployed. No legacy server retirement, broader health audit, independent restore or off-site monitoring validation is claimed.
+The central security manager on the legacy host remains operational. The Windows endpoint agent was upgraded to match the manager, registered under its standardized identity, validated with a controlled Sysmon alert and manager-side FIM scan records, and then connected through the existing private overlay. A manager metadata synchronization issue cleared after a controlled restart; stale endpoint registrations were removed only after replacement validation (disconnected obsolete desktop registration removal does not imply physical retirement). See the Windows endpoint baseline. Project Daedalus and n8n are retired by owner decision effective December 18, 2026; physical decommissioning remains unverified, and historical records and required data must be preserved. [Kestra Core OSS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is selected for future automation on the separate planned automation platform; it is not deployed. No legacy host retirement, broader health audit, independent restore or off-site monitoring validation is claimed.
 
 ## December 19 scoped monitoring follow-up
 
-primary Linux workstation was enrolled with the existing manager and validated via the private overlay. A controlled manager restart resolved initial metadata/database and group-registration errors; the manager, indexer and dashboard reported active, both endpoint agents were active, and primary Linux workstation FIM timestamps and subsequent alerts were received. No manual database edits or enrollment-listener changes. Subsequent controlled endpoint reboot passed: both endpoint agents remained active, central services active, fresh primary Linux workstation FIM timestamps and 32 post-boot alerts verified. Broader assurance remains open. See the primary Linux workstation commissioning record. legacy server remains the interim manager until the planned shared-services platform migration is separately validated.
+primary Linux workstation was enrolled with the existing manager and validated via the private overlay. A controlled manager restart resolved initial metadata/database and group-registration errors; the manager, indexer and dashboard reported active, both endpoint agents were active, and primary Linux workstation FIM timestamps and subsequent alerts were received. No manual database edits or enrollment-listener changes. Subsequent controlled endpoint reboot passed: both endpoint agents remained active, central services active, fresh primary Linux workstation FIM timestamps and 32 post-boot alerts verified. Broader assurance remains open. See the primary Linux workstation commissioning record. legacy host remains the interim manager until the planned shared-services platform migration is separately validated.
 
 ## December 19 wired networking and recovery
 
@@ -181,7 +181,7 @@ USB 3.0 Gigabit Ethernet is now primary, with Wi-Fi retained as a higher-metric 
 
 ## December 21–22 — Wazuh 5 production acceptance
 
-The owner completed a clean, coordinated Wazuh 5.0.0 deployment on legacy server, primary Linux workstation and Windows endpoint, with final acceptance on December 22 UTC (December 21 local). All three agents delivered fresh telemetry, the central cluster was healthy, and scoped antivirus and network-sensor ingestion tests passed. All 21 inspected retention assignments were verified after reconciliation. The historical Wazuh 4/Filebeat stack and identified migration artifacts were retired; earlier custom detection definitions are reference material, not deployed Wazuh 5 detection content.
+The owner completed a clean, coordinated Wazuh 5.0.0 deployment on legacy host, primary Linux workstation and Windows endpoint, with final acceptance on December 22 UTC (December 21 local). All three agents delivered fresh telemetry, the central cluster was healthy, and scoped antivirus and network-sensor ingestion tests passed. All 21 inspected retention assignments were verified after reconciliation. The historical Wazuh 4/Filebeat stack and identified migration artifacts were retired; earlier custom detection definitions are reference material, not deployed Wazuh 5 detection content.
 
 The the legacy host remains in production infrastructure until its successor is commissioned, validated and accepted. Ongoing work includes independently recoverable backups, coordinated signed package updates, observed retention rollover/expiry, and further version-specific detection validation. [Sanitized acceptance evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md) · [Technical journal](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html).
 
@@ -203,7 +203,7 @@ Upgraded the wired passive IDS to Suricata 8.0.9; observed central telemetry fel
 
 ## December 27 follow-up
 
-[Suricata 8 acceptance follow-up](docs/evidence/atlas-v1-suricata8-2026-12-26.md#december-27-follow-up): initial scheduled maintenance succeeded in 19 seconds, 53,822 rules; no changed-rule deployment claim. Local connected route preference and reported adapter duplex require separate investigation. legacy server remains production. primary Linux workstation commissioning record.
+[Suricata 8 acceptance follow-up](docs/evidence/atlas-v1-suricata8-2026-12-26.md#december-27-follow-up): initial scheduled maintenance succeeded in 19 seconds, 53,822 rules; no changed-rule deployment claim. Local connected route preference and reported adapter duplex require separate investigation. legacy host remains production. primary Linux workstation commissioning record.
 
 ## Latest security acceptance
 

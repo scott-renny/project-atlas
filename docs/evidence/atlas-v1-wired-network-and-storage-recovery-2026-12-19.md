@@ -52,3 +52,8 @@ This is passive IDS for traffic visible to the host Ethernet interface, not a wh
 - Scope discipline matters: address immediate storage risk, verify the requested change, document unrelated findings without opening a separate maintenance project.
 
 Public evidence is sanitized; no live addresses, interface identifiers, SSIDs, serial numbers, UUIDs, torrent names, raw logs or credentials are published.
+
+
+## Physical Ethernet-loss failover follow-up — 2027-01-01
+
+A later owner-operated test physically removed the Ethernet cable from Atlas v1 and moved it to the recovered legacy desktop. The owner confirmed Atlas automatically failed over to Wi-Fi and remained accessible over the network. This adds a physical-link-loss test to the earlier software interface-down simulation recorded above. The test demonstrates functional Ethernet-to-Wi-Fi failover in the observed session; no packet-loss duration, throughput, sustained-uptime, service-by-service health or repeated failover/failback measurements were captured. The Ethernet cable was repurposed for the desktop during the test. Keep the existing route preference and production monitoring requirements; this is a scoped functional check, not complete network resilience acceptance.
